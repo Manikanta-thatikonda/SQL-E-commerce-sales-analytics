@@ -1,4 +1,5 @@
 # Social Media Analytics Using SQL
+Project pitch video(Youtube) - https://youtu.be/RXr9t1picy4
 
 ## About the Project
 
